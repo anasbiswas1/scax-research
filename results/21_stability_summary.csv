@@ -1,0 +1,9 @@
+task,method,runs,patients,same_every_run,mean_overlap,k_differs_share,k_spread_median,k_spread_max,top1_same_share,sound_share,precision_mean
+brfss2015_heart,SHAP,2,200,1.0,1.0,,,,,,
+brfss2015_heart,SCAX,2,200,1.0,1.0,,,,,,
+cdc_diabetes,SHAP,2,200,1.0,1.0,,,,,,
+cdc_diabetes,SCAX,2,200,1.0,1.0,,,,,,
+brfss2015_heart,LIME,5,200,0.365,0.8632380952380952,0.825,1.0,8.0,0.995,,
+brfss2015_heart,Anchors,3,200,0.645,0.8631765873015873,,,,,0.0,0.9794016367033864
+cdc_diabetes,LIME,5,200,0.205,0.8358869047619047,0.81,1.0,6.0,0.98,,
+cdc_diabetes,Anchors,3,200,0.435,0.7972936507936508,,,,,0.0,0.9723077749777692

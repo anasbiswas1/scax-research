@@ -118,7 +118,7 @@
     }
   ],
   "definitions": "same_every_run: SHAP and LIME, same top-5 features (order ignored); Anchors, same features in the rule; SCAX, identical candidate set. mean_overlap: average pairwise Jaccard between runs.",
-  "_written_utc": "2026-11-29T11:53:49+00:00",
+  "_written_utc": "2026-11-29T12:00:42+00:00",
   "_versions": {
     "python": "3.13.18",
     "numpy": "2.4.6",

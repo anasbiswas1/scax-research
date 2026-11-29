@@ -1,0 +1,138 @@
+{
+  "source_files": [
+    "09_test_releases.csv",
+    "16_table_main.csv",
+    "05_frozen.json",
+    "configs/frozen/*.json"
+  ],
+  "checks": {
+    "brfss2015_heart": {
+      "model_hash_matches_frozen": true,
+      "explained_test_patients": 5000,
+      "shap_additivity_max_gap": 2.86102294921875e-06,
+      "xgboost_version": "3.4.1"
+    },
+    "cdc_diabetes": {
+      "model_hash_matches_frozen": true,
+      "explained_test_patients": 5000,
+      "shap_additivity_max_gap": 4.291534423828125e-06,
+      "xgboost_version": "3.4.1"
+    }
+  },
+  "agreement": [
+    {
+      "task": "brfss2015_heart",
+      "kind": "negative outcome",
+      "policy_certified": true,
+      "features": 21,
+      "spearman_rho": 0.8538013498300078,
+      "top5_overlap": 4,
+      "top5_by_use": [
+        "Had a stroke",
+        "Age group",
+        "General health (self-rated)",
+        "High blood pressure",
+        "High cholesterol"
+      ],
+      "top5_by_shap": [
+        "Age group",
+        "General health (self-rated)",
+        "High blood pressure",
+        "High cholesterol",
+        "Sex"
+      ],
+      "never_used": [
+        "Eats fruit daily",
+        "Has health cover"
+      ]
+    },
+    {
+      "task": "brfss2015_heart",
+      "kind": "enrichment",
+      "policy_certified": true,
+      "features": 21,
+      "spearman_rho": 0.7803770328354942,
+      "top5_overlap": 4,
+      "top5_by_use": [
+        "Age group",
+        "General health (self-rated)",
+        "High blood pressure",
+        "Cholesterol checked (5 years)",
+        "High cholesterol"
+      ],
+      "top5_by_shap": [
+        "General health (self-rated)",
+        "Age group",
+        "High blood pressure",
+        "Sex",
+        "High cholesterol"
+      ],
+      "never_used": [
+        "Has health cover",
+        "Physically active"
+      ]
+    },
+    {
+      "task": "cdc_diabetes",
+      "kind": "negative outcome",
+      "policy_certified": true,
+      "features": 21,
+      "spearman_rho": 0.7844155844155845,
+      "top5_overlap": 4,
+      "top5_by_use": [
+        "General health (self-rated)",
+        "High blood pressure",
+        "Age group",
+        "Body mass index",
+        "Had a stroke"
+      ],
+      "top5_by_shap": [
+        "General health (self-rated)",
+        "Age group",
+        "High blood pressure",
+        "Body mass index",
+        "High cholesterol"
+      ],
+      "never_used": [
+        "Has health cover"
+      ]
+    },
+    {
+      "task": "cdc_diabetes",
+      "kind": "enrichment",
+      "policy_certified": false,
+      "features": 21,
+      "spearman_rho": 0.693731767669819,
+      "top5_overlap": 3,
+      "top5_by_use": [
+        "Cholesterol checked (5 years)",
+        "Age group",
+        "Body mass index",
+        "General health (self-rated)",
+        "Heavy drinking"
+      ],
+      "top5_by_shap": [
+        "General health (self-rated)",
+        "High blood pressure",
+        "Body mass index",
+        "Age group",
+        "High cholesterol"
+      ],
+      "never_used": []
+    }
+  ],
+  "note": "Feature use: share of certified explanations of each claim kind that constrain the feature. SHAP: mean absolute TreeSHAP value (log-odds) over the same patients. Only claims with a certified policy are drawn in the figure.",
+  "_written_utc": "2026-11-29T06:03:21+00:00",
+  "_versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "z3": null,
+    "pysat": null,
+    "statsmodels": "0.15.0"
+  }
+}

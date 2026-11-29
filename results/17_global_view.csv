@@ -1,0 +1,85 @@
+task,kind,kind_plain,policy_certified,feature,feature_plain,n_explanations,n_using,share_using,use_rank,mean_abs_shap,shap_rank
+brfss2015_heart,enrichment,high-risk claim,True,Age,Age group,1300,1274,0.98,1,0.4687720537185669,2
+brfss2015_heart,enrichment,high-risk claim,True,GenHlth,General health (self-rated),1300,1216,0.9353846153846154,2,0.5004999041557312,1
+brfss2015_heart,enrichment,high-risk claim,True,HighBP,High blood pressure,1300,827,0.6361538461538462,3,0.33590468764305115,3
+brfss2015_heart,enrichment,high-risk claim,True,CholCheck,Cholesterol checked (5 years),1300,784,0.6030769230769231,4,0.010272636078298092,19
+brfss2015_heart,enrichment,high-risk claim,True,HighChol,High cholesterol,1300,739,0.5684615384615385,5,0.2747341990470886,5
+brfss2015_heart,enrichment,high-risk claim,True,Sex,Sex,1300,534,0.4107692307692308,6,0.33539095520973206,4
+brfss2015_heart,enrichment,high-risk claim,True,HvyAlcoholConsump,Heavy drinking,1300,489,0.37615384615384617,7,0.021506598219275475,12
+brfss2015_heart,enrichment,high-risk claim,True,Smoker,Smoked 100+ cigarettes,1300,244,0.18769230769230769,8,0.1472824215888977,8
+brfss2015_heart,enrichment,high-risk claim,True,Income,Income level,1300,204,0.15692307692307692,9,0.07584179937839508,10
+brfss2015_heart,enrichment,high-risk claim,True,DiffWalk,Difficulty walking,1300,192,0.1476923076923077,10,0.17057371139526367,7
+brfss2015_heart,enrichment,high-risk claim,True,Stroke,Had a stroke,1300,147,0.11307692307692307,11,0.18204320967197418,6
+brfss2015_heart,enrichment,high-risk claim,True,PhysHlth,Poor physical health days,1300,117,0.09,12,0.052023615688085556,11
+brfss2015_heart,enrichment,high-risk claim,True,Diabetes,Diabetes,1300,42,0.03230769230769231,13,0.10027892887592316,9
+brfss2015_heart,enrichment,high-risk claim,True,Education,Education level,1300,26,0.02,14,0.01889686845242977,13
+brfss2015_heart,enrichment,high-risk claim,True,BMI,Body mass index,1300,26,0.02,14,0.015272660180926323,17
+brfss2015_heart,enrichment,high-risk claim,True,Veggies,Eats vegetables daily,1300,11,0.008461538461538461,16,0.018167968839406967,14
+brfss2015_heart,enrichment,high-risk claim,True,MentHlth,Poor mental health days,1300,7,0.005384615384615384,17,0.015362913720309734,16
+brfss2015_heart,enrichment,high-risk claim,True,NoDocbcCost,Skipped doctor (cost),1300,2,0.0015384615384615385,18,0.016289157792925835,15
+brfss2015_heart,enrichment,high-risk claim,True,Fruits,Eats fruit daily,1300,1,0.0007692307692307692,19,0.0032815933227539062,20
+brfss2015_heart,enrichment,high-risk claim,True,PhysActivity,Physically active,1300,0,0.0,20,0.01120439637452364,18
+brfss2015_heart,enrichment,high-risk claim,True,AnyHealthcare,Has health cover,1300,0,0.0,20,0.0,21
+brfss2015_heart,negative outcome,low-risk claim,True,Stroke,Had a stroke,3263,3257,0.9981612013484523,1,0.07262817770242691,10
+brfss2015_heart,negative outcome,low-risk claim,True,Age,Age group,3263,3211,0.9840637450199203,2,0.8216739892959595,1
+brfss2015_heart,negative outcome,low-risk claim,True,GenHlth,General health (self-rated),3263,3009,0.9221575237511492,3,0.4361113905906677,2
+brfss2015_heart,negative outcome,low-risk claim,True,HighBP,High blood pressure,3263,1933,0.5923996322402697,4,0.4165131747722626,3
+brfss2015_heart,negative outcome,low-risk claim,True,HighChol,High cholesterol,3263,1561,0.47839411584431507,5,0.30512526631355286,4
+brfss2015_heart,negative outcome,low-risk claim,True,DiffWalk,Difficulty walking,3263,1293,0.3962611094085198,6,0.11537036299705505,8
+brfss2015_heart,negative outcome,low-risk claim,True,Sex,Sex,3263,939,0.28777198896720807,7,0.29541924595832825,5
+brfss2015_heart,negative outcome,low-risk claim,True,Income,Income level,3263,866,0.26539993870671164,8,0.15112830698490143,7
+brfss2015_heart,negative outcome,low-risk claim,True,Diabetes,Diabetes,3263,719,0.22034937174379404,9,0.06764920800924301,11
+brfss2015_heart,negative outcome,low-risk claim,True,NoDocbcCost,Skipped doctor (cost),3263,648,0.1985902543671468,10,0.014515229500830173,17
+brfss2015_heart,negative outcome,low-risk claim,True,MentHlth,Poor mental health days,3263,594,0.18204106650321789,11,0.026667507365345955,12
+brfss2015_heart,negative outcome,low-risk claim,True,PhysHlth,Poor physical health days,3263,571,0.1749923383389519,12,0.07764291018247604,9
+brfss2015_heart,negative outcome,low-risk claim,True,Smoker,Smoked 100+ cigarettes,3263,505,0.15476555317192767,13,0.15636974573135376,6
+brfss2015_heart,negative outcome,low-risk claim,True,BMI,Body mass index,3263,235,0.07201961385228317,14,0.015433209016919136,16
+brfss2015_heart,negative outcome,low-risk claim,True,HvyAlcoholConsump,Heavy drinking,3263,29,0.008887526815813668,15,0.023092452436685562,13
+brfss2015_heart,negative outcome,low-risk claim,True,Education,Education level,3263,22,0.006742261722341404,16,0.019338026642799377,15
+brfss2015_heart,negative outcome,low-risk claim,True,CholCheck,Cholesterol checked (5 years),3263,13,0.00398406374501992,17,0.021877961233258247,14
+brfss2015_heart,negative outcome,low-risk claim,True,Veggies,Eats vegetables daily,3263,1,0.00030646644192460924,18,0.012077691964805126,18
+brfss2015_heart,negative outcome,low-risk claim,True,PhysActivity,Physically active,3263,1,0.00030646644192460924,18,0.009845217689871788,19
+brfss2015_heart,negative outcome,low-risk claim,True,Fruits,Eats fruit daily,3263,0,0.0,20,0.0035852291621267796,20
+brfss2015_heart,negative outcome,low-risk claim,True,AnyHealthcare,Has health cover,3263,0,0.0,20,0.0,21
+cdc_diabetes,enrichment,high-risk claim,False,CholCheck,Cholesterol checked (5 years),1749,1739,0.9942824471126358,1,0.020524702966213226,14
+cdc_diabetes,enrichment,high-risk claim,False,Age,Age group,1749,1727,0.9874213836477987,2,0.2421044558286667,4
+cdc_diabetes,enrichment,high-risk claim,False,BMI,Body mass index,1749,1719,0.9828473413379074,3,0.35698115825653076,3
+cdc_diabetes,enrichment,high-risk claim,False,GenHlth,General health (self-rated),1749,1718,0.982275586049171,4,0.5272970199584961,1
+cdc_diabetes,enrichment,high-risk claim,False,HvyAlcoholConsump,Heavy drinking,1749,1545,0.8833619210977701,5,0.04211048781871796,10
+cdc_diabetes,enrichment,high-risk claim,False,HighBP,High blood pressure,1749,857,0.48999428244711263,6,0.44155097007751465,2
+cdc_diabetes,enrichment,high-risk claim,False,HighChol,High cholesterol,1749,679,0.3882218410520297,7,0.23221011459827423,5
+cdc_diabetes,enrichment,high-risk claim,False,Income,Income level,1749,258,0.14751286449399656,8,0.1061469316482544,6
+cdc_diabetes,enrichment,high-risk claim,False,Sex,Sex,1749,188,0.10748999428244711,9,0.09077617526054382,7
+cdc_diabetes,enrichment,high-risk claim,False,Education,Education level,1749,78,0.044596912521440824,10,0.02586635760962963,12
+cdc_diabetes,enrichment,high-risk claim,False,MentHlth,Poor mental health days,1749,77,0.0440251572327044,11,0.027387719601392746,11
+cdc_diabetes,enrichment,high-risk claim,False,AnyHealthcare,Has health cover,1749,54,0.030874785591766724,12,0.0031096043530851603,21
+cdc_diabetes,enrichment,high-risk claim,False,DiffWalk,Difficulty walking,1749,47,0.026872498570611778,13,0.05519435182213783,9
+cdc_diabetes,enrichment,high-risk claim,False,HeartDiseaseorAttack,Heart disease or attack,1749,35,0.020011435105774727,14,0.07650234550237656,8
+cdc_diabetes,enrichment,high-risk claim,False,NoDocbcCost,Skipped doctor (cost),1749,35,0.020011435105774727,14,0.008207226172089577,20
+cdc_diabetes,enrichment,high-risk claim,False,PhysHlth,Poor physical health days,1749,17,0.009719839908519153,16,0.01686551421880722,15
+cdc_diabetes,enrichment,high-risk claim,False,Fruits,Eats fruit daily,1749,9,0.005145797598627788,17,0.015556174330413342,17
+cdc_diabetes,enrichment,high-risk claim,False,Smoker,Smoked 100+ cigarettes,1749,8,0.004574042309891366,18,0.015268996357917786,18
+cdc_diabetes,enrichment,high-risk claim,False,PhysActivity,Physically active,1749,7,0.004002287021154946,19,0.016491979360580444,16
+cdc_diabetes,enrichment,high-risk claim,False,Stroke,Had a stroke,1749,5,0.002858776443682104,20,0.023202167823910713,13
+cdc_diabetes,enrichment,high-risk claim,False,Veggies,Eats vegetables daily,1749,3,0.0017152658662092624,21,0.010167372412979603,19
+cdc_diabetes,negative outcome,low-risk claim,True,GenHlth,General health (self-rated),2932,2916,0.9945429740791268,1,0.6902663111686707,1
+cdc_diabetes,negative outcome,low-risk claim,True,HighBP,High blood pressure,2932,2393,0.8161664392905866,2,0.4481407403945923,3
+cdc_diabetes,negative outcome,low-risk claim,True,Age,Age group,2932,2383,0.812755798090041,3,0.4895363748073578,2
+cdc_diabetes,negative outcome,low-risk claim,True,BMI,Body mass index,2932,2084,0.7107776261937244,4,0.38160163164138794,4
+cdc_diabetes,negative outcome,low-risk claim,True,Stroke,Had a stroke,2932,1150,0.3922237380627558,5,0.012438747100532055,16
+cdc_diabetes,negative outcome,low-risk claim,True,Income,Income level,2932,1072,0.3656207366984993,6,0.14253097772598267,6
+cdc_diabetes,negative outcome,low-risk claim,True,HighChol,High cholesterol,2932,1004,0.3424283765347885,7,0.27746912837028503,5
+cdc_diabetes,negative outcome,low-risk claim,True,HeartDiseaseorAttack,Heart disease or attack,2932,620,0.21145975443383355,8,0.04428678750991821,10
+cdc_diabetes,negative outcome,low-risk claim,True,DiffWalk,Difficulty walking,2932,558,0.1903137789904502,9,0.0379379577934742,12
+cdc_diabetes,negative outcome,low-risk claim,True,Sex,Sex,2932,392,0.13369713506139155,10,0.09298253059387207,7
+cdc_diabetes,negative outcome,low-risk claim,True,Education,Education level,2932,111,0.037858117326057296,11,0.042147472500801086,11
+cdc_diabetes,negative outcome,low-risk claim,True,PhysActivity,Physically active,2932,94,0.032060027285129605,12,0.015647800639271736,15
+cdc_diabetes,negative outcome,low-risk claim,True,CholCheck,Cholesterol checked (5 years),2932,77,0.02626193724420191,13,0.06752235442399979,8
+cdc_diabetes,negative outcome,low-risk claim,True,Veggies,Eats vegetables daily,2932,58,0.019781718963165076,14,0.005680731497704983,19
+cdc_diabetes,negative outcome,low-risk claim,True,Fruits,Eats fruit daily,2932,56,0.019099590723055934,15,0.019587593153119087,14
+cdc_diabetes,negative outcome,low-risk claim,True,NoDocbcCost,Skipped doctor (cost),2932,48,0.01637107776261937,16,0.003247340675443411,20
+cdc_diabetes,negative outcome,low-risk claim,True,MentHlth,Poor mental health days,2932,45,0.015347885402455661,17,0.02875073254108429,13
+cdc_diabetes,negative outcome,low-risk claim,True,HvyAlcoholConsump,Heavy drinking,2932,44,0.015006821282401092,18,0.05848749354481697,9
+cdc_diabetes,negative outcome,low-risk claim,True,PhysHlth,Poor physical health days,2932,23,0.007844474761255117,19,0.009631212800741196,18
+cdc_diabetes,negative outcome,low-risk claim,True,Smoker,Smoked 100+ cigarettes,2932,6,0.0020463847203274215,20,0.010675259865820408,17
+cdc_diabetes,negative outcome,low-risk claim,True,AnyHealthcare,Has health cover,2932,0,0.0,21,0.0029843805823475122,21

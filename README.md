@@ -15,7 +15,7 @@ What SCAX certifies:
 3. If the release policy is certified, its error rate among released patients is at most alpha_sel,
    with probability at least 1 - delta_2.
 
-SCAX differs from the authors' FG-LTT project (faithfulness-gated selective ECG diagnosis with a
+SCAX differs from the author's FG-LTT project (faithfulness-gated selective ECG diagnosis with a
 Learn-then-Test guarantee) and XIDS-Certify (adversarial robustness certificates for intrusion
 detection): it certifies the recorded-outcome risk of formally sound explanation regions on
 population-health tables.
@@ -35,6 +35,6 @@ results/     small CSV and JSON outputs and figures
 Data live on Google Drive under `SCAX_Research/datasets/`, outside the repository. Raw CDC BRFSS
 files are not redistributed; Kaggle and UCI terms apply to the public tables.
 
-## Authors
+## Author
 
-Md Anas Biswas and Alif Laila, School of Computing, University of Portsmouth.
+Md Anas Biswas, School of Computing, University of Portsmouth.

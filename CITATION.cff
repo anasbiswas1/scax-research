@@ -7,9 +7,6 @@ authors:
     given-names: Md Anas
     orcid: "https://orcid.org/0009-0009-0113-5816"
     affiliation: "School of Computing, University of Portsmouth"
-  - family-names: Laila
-    given-names: Alif
-    affiliation: "School of Computing, University of Portsmouth"
 repository-code: "https://github.com/anasbiswas1/scax-research"
 abstract: >-
   SCAX is a certify-or-abstain framework for disease classification on public health data. A tree
